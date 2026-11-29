@@ -47,7 +47,7 @@ export class Dashboard implements AfterViewInit, OnDestroy {
       id: 1,
       name: 'Employee Scheduler',
       descriptionKey: 'description.proj1',
-      demoUrlKey: 'https://modernswiftshifter.netlify.app',
+      demoUrlKey: 'https://empsched.netlify.app',
       techStackKey: this.techStackArray.filter((tech) => [1, 2, 3].includes(tech.id)),
       docs: [
         {
